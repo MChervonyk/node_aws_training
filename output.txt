@@ -1,0 +1,1 @@
+This is sample data from the input file that will be read by promisesWrite.js and written to output.txt

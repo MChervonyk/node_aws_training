@@ -1,0 +1,7 @@
+{
+    "name": "Mike's Node AWS Training",
+    "version": "1.0.0",
+    "description": "A simple Node.js application for AWS training",
+    "main": "app.js",
+    "dataFile": "input.txt"
+}
